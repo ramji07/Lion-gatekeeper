@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Lion Gatekeeper">
+  <rect width="64" height="64" rx="16" fill="#050505"/>
+  <path d="M32 8 48 18v17c0 11-7.4 17.6-16 21-8.6-3.4-16-10-16-21V18L32 8Z" fill="url(#g)"/>
+  <path d="M22 31c3-10 17-10 20 0-1 9-5 13-10 13s-9-4-10-13Z" fill="#080808"/>
+  <path d="M26 28h3m6 0h3M28 36h8" stroke="#f8c14a" stroke-width="3" stroke-linecap="round"/>
+  <defs><linearGradient id="g" x1="14" x2="51" y1="10" y2="55"><stop stop-color="#ffe8aa"/><stop offset=".45" stop-color="#f8c14a"/><stop offset="1" stop-color="#ff7a18"/></linearGradient></defs>
+</svg>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blocked by Lion Gatekeeper</title>
+    <link rel="stylesheet" href="shared.css" />
+    <link rel="stylesheet" href="blocked.css" />
+  </head>
+  <body>
+    <main class="blocked-screen">
+      <section class="warning glass">
+        <div class="lion-mark" aria-hidden="true">
+          <span>LG</span>
+        </div>
+        <p class="eyebrow">Lion Mode Activated</p>
+        <h1>This distraction is blocked.</h1>
+        <p class="lead">
+          You chose focus. Lion Gatekeeper is holding the gate so your attention can stay with the work.
+        </p>
+        <div class="site" id="blockedSite">blocked site</div>
+        <div class="actions">
+          <button id="startFocus" class="button primary" type="button">Start 25 Minute Focus</button>
+          <button id="openOptions" class="button secondary" type="button">Edit Rules</button>
+        </div>
+        <p class="muted small">Close this tab and return to your task. The impulse will pass faster than the work will.</p>
+      </section>
+    </main>
+    <script src="blocked.js"></script>
+  </body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lion Gatekeeper</title>
+    <link rel="stylesheet" href="shared.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="brand">
+        <span class="mark" aria-hidden="true">LG</span>
+        <div>
+          <h1>Lion Gatekeeper</h1>
+          <p>Focus System</p>
+        </div>
+      </header>
+
+      <section class="glass panel">
+        <div class="row">
+          <div>
+            <div class="eyebrow">Protection</div>
+            <strong id="modeLabel">Focus guard ready</strong>
+          </div>
+          <button id="enabledToggle" class="toggle" type="button" aria-label="Toggle blocking" aria-pressed="false"></button>
+        </div>
+        <div id="timer" class="timer">25:00</div>
+        <div class="row">
+          <button id="startFocus" class="button primary" type="button">Start Focus</button>
+          <button id="stopFocus" class="button secondary" type="button">Stop</button>
+        </div>
+      </section>
+
+      <section class="glass panel">
+        <div class="stat-grid">
+          <div class="stat">
+            <strong id="blockedAttempts">0</strong>
+            <span>Blocked</span>
+          </div>
+          <div class="stat">
+            <strong id="focusHours">0h</strong>
+            <span>Focus</span>
+          </div>
+          <div class="stat">
+            <strong id="sessionsCompleted">0</strong>
+            <span>Sessions</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="glass panel">
+        <div class="row">
+          <div>
+            <div class="eyebrow">Blocked sites</div>
+            <span class="muted">Local list only</span>
+          </div>
+          <button id="openOptions" class="button secondary" type="button">Edit</button>
+        </div>
+        <div id="siteList" class="site-list"></div>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
